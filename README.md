@@ -1,6 +1,6 @@
 # Jacob Amoah
 Hello ,
-My name is Jacob Amoah. I am a software developer with a Bachelor’s degree in Applied Software Development. I enjoy building efficient, user-friendly applications and solving technical challenges that create value for users and organizations.
+I am Jacob Amoah. I am a software developer with a Bachelor’s degree in Applied Software Development. I enjoy building efficient, user-friendly applications and solving technical challenges that create value for users and organizations.
 
 ## About me 
 
